@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<books>
+  <book id="1">
+    <title>Yayati</title>
+    <author>	V. S. Khandekar</author>
+    <price>2000</price>
+    <genre>Mythological / Historical</genre>
+   
+  </book>
+  <book id="2">
+    <title>Shriman Yogi</title>
+    <author>Ranjit Desai</author>
+    <price>2500</price>
+    <genre>Historical / Biographical</genre>
+  
+  </book>
+  <book id="3">
+    <title>Upara</title>
+    <author>Laxman Mane</author>
+    <price>3000</price>
+    <genre>Autobiography / Dalit Memoir</genre>
+    
+  </book>
+  <book id="4">
+    <title>Faster Fene</title>
+    <author>B. R. Bhagwat</author>
+    <price>2600</price>
+    <genre>Mystery / Adventure (series)</genre>
+  </book>
+  <book id="5">
+    <title>Yamuna Paryatan</title>
+    <author>Baba Padmanji</author>
+    <price>3000</price>
+    <genre>Social / Religious Novel</genre>
+   
+  </book>
+</books>
